@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bqym2qosp01qm"]
+
+[ext_resource type="Script" uid="uid://cqorb7vwmu8le" path="res://passerby_spawner.gd" id="1_ojnv6"]
+[ext_resource type="PackedScene" uid="uid://clmwx0uak46m2" path="res://passerby.tscn" id="2_ywwsv"]
+
+[node name="PasserbySpawner" type="Node2D" unique_id=2021187138]
+script = ExtResource("1_ojnv6")
+passerby_scene = ExtResource("2_ywwsv")
+
+[node name="Timer" type="Timer" parent="." unique_id=269072122]
+wait_time = 3.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

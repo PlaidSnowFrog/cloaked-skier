@@ -1,16 +1,18 @@
 [gd_scene format=3 uid="uid://ce75lyw8le4ku"]
 
-[ext_resource type="Texture2D" uid="uid://ckd0q8fsxaf7v" path="res://assets/skier.png" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://iqens513gvvx" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://iqens513gvvx" path="res://player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://ckd0q8fsxaf7v" path="res://assets/skier.png" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uwm63"]
 size = Vector2(16, 15)
 
 [node name="Player" type="CharacterBody2D" unique_id=785412843]
-script = ExtResource("1_onrkg")
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1149790342]
-texture = ExtResource("1_4flbx")
+texture = ExtResource("2_qhqgy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=383923519]
 position = Vector2(0, 0.5)

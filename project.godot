@@ -13,6 +13,10 @@ config_version=5
 config/name="Cloaked Skier"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
+[autoload]
+
+ScoreManager="*uid://cudxvh52bcwiw"
+
 [display]
 
 window/stretch/mode="canvas_items"
