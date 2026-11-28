@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://clmwx0uak46m2"]
 
 [ext_resource type="Texture2D" uid="uid://c78ik4rkypi3w" path="res://assets/passerby.png" id="1_iw8bd"]
-[ext_resource type="Script" uid="uid://f4gblh5mcsck" path="res://passerby.gd" id="1_t1vaa"]
+[ext_resource type="Script" uid="uid://f4gblh5mcsck" path="res://scripts/passerby.gd" id="1_t1vaa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uwm63"]
 size = Vector2(16, 16)
 
-[node name="Passerby" type="CharacterBody2D" unique_id=1083297304]
+[node name="Passerby" type="Area2D" unique_id=1309582843]
 script = ExtResource("1_t1vaa")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=956610654]

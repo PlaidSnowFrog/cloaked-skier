@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bvm6v7ikse3hp"]
 
-[ext_resource type="Script" uid="uid://bcf3we5p7uwaa" path="res://coin_spawner.gd" id="1_7h776"]
-[ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://coin.tscn" id="2_7dcau"]
+[ext_resource type="Script" uid="uid://bcf3we5p7uwaa" path="res://scripts/coin_spawner.gd" id="1_7h776"]
+[ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://scenes/coin.tscn" id="2_7dcau"]
 
 [node name="Coin_Spawner" type="Node2D" unique_id=331424730]
 script = ExtResource("1_7h776")

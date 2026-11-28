@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b1dg52nwryg4k"]
+
+[ext_resource type="Script" uid="uid://c4f3q4wocwt2e" path="res://scripts/hud.gd" id="1_37p78"]
+[ext_resource type="FontFile" uid="uid://dbt4pdhlmgrk6" path="res://assets/quaver.ttf" id="2_oo0fn"]
+
+[node name="HUD" type="Control" unique_id=1943327424]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_37p78")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=374643497]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+text = "Score: 0"
+
+[node name="HighScore" type="Label" parent="." unique_id=1994540960]
+layout_mode = 0
+offset_top = 15.0
+offset_right = 54.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+text = "High: 0"

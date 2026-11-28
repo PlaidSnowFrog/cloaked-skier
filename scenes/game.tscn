@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://j45bisy6p4mb"]
 
-[ext_resource type="PackedScene" uid="uid://bvm6v7ikse3hp" path="res://coin_spawner.tscn" id="2_iywne"]
-[ext_resource type="PackedScene" uid="uid://bqym2qosp01qm" path="res://passerby_spawner.tscn" id="3_p57ef"]
-[ext_resource type="PackedScene" uid="uid://ce75lyw8le4ku" path="res://player.tscn" id="4_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://bvm6v7ikse3hp" path="res://scenes/coin_spawner.tscn" id="2_iywne"]
+[ext_resource type="PackedScene" path="res://scenes/spawner.tscn" id="3_p57ef"]
+[ext_resource type="PackedScene" uid="uid://ce75lyw8le4ku" path="res://scenes/player.tscn" id="4_u5sy4"]
 [ext_resource type="Texture2D" uid="uid://c0pdkvo7x64ms" path="res://assets/strip.png" id="5_7jktm"]
-[ext_resource type="PackedScene" uid="uid://b1dg52nwryg4k" path="res://hud.tscn" id="5_ryrav"]
-[ext_resource type="PackedScene" uid="uid://bddp1ks5a8d4u" path="res://snow_clump_spawner.tscn" id="6_ryrav"]
+[ext_resource type="PackedScene" uid="uid://b1dg52nwryg4k" path="res://scenes/hud.tscn" id="5_ryrav"]
+[ext_resource type="PackedScene" uid="uid://clmwx0uak46m2" path="res://scenes/passerby.tscn" id="7_pby"]
+[ext_resource type="PackedScene" uid="uid://dro0tyi2fsagx" path="res://scenes/snow_clump.tscn" id="8_clump"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_uwm63"]
 normal = Vector2(0, 1)
@@ -15,12 +16,6 @@ distance = -67.0
 distance = -69.0
 
 [node name="Game" type="Node2D" unique_id=312860542]
-
-[node name="Coin_Spawner" parent="." unique_id=331424730 instance=ExtResource("2_iywne")]
-position = Vector2(164, 0)
-
-[node name="PasserbySpawner" parent="." unique_id=2021187138 instance=ExtResource("3_p57ef")]
-position = Vector2(-158, -1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1871431077]
 zoom = Vector2(4, 4)
@@ -38,10 +33,10 @@ position = Vector2(-120, -40)
 
 [node name="HUD" parent="." unique_id=1943327424 instance=ExtResource("5_ryrav")]
 z_index = 5
-offset_left = 62.0
-offset_top = -85.0
-offset_right = 62.0
-offset_bottom = -85.0
+offset_left = 72.0
+offset_top = -74.0
+offset_right = 72.0
+offset_bottom = -74.0
 
 [node name="Parallax" type="Node" parent="." unique_id=100610732]
 
@@ -64,5 +59,18 @@ repeat_times = 5
 position = Vector2(1, -77)
 texture = ExtResource("5_7jktm")
 
-[node name="Snow_Clump_Spawner" parent="." unique_id=698812283 instance=ExtResource("6_ryrav")]
+[node name="Spawners" type="Node" parent="." unique_id=75036377]
+
+[node name="Snow_Clump_Spawner" parent="Spawners" unique_id=698812283 instance=ExtResource("3_p57ef")]
 position = Vector2(150, 0)
+scene = ExtResource("8_clump")
+
+[node name="PasserbySpawner" parent="Spawners" unique_id=2021187138 instance=ExtResource("3_p57ef")]
+position = Vector2(-158, 0)
+scene = ExtResource("7_pby")
+side = 0
+vertical_padding = 0.0
+interval = 3.0
+
+[node name="Coin_Spawner" parent="Spawners" unique_id=331424730 instance=ExtResource("2_iywne")]
+position = Vector2(164, 0)
