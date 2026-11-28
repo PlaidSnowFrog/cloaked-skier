@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ce75lyw8le4ku" path="res://player.tscn" id="4_u5sy4"]
 [ext_resource type="Texture2D" uid="uid://c0pdkvo7x64ms" path="res://assets/strip.png" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://b1dg52nwryg4k" path="res://hud.tscn" id="5_ryrav"]
+[ext_resource type="PackedScene" uid="uid://bddp1ks5a8d4u" path="res://snow_clump_spawner.tscn" id="6_ryrav"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_uwm63"]
 normal = Vector2(0, 1)
@@ -62,3 +63,6 @@ repeat_times = 5
 [node name="Sprite2D" type="Sprite2D" parent="Parallax/Parallax2D2" unique_id=1878722148]
 position = Vector2(1, -77)
 texture = ExtResource("5_7jktm")
+
+[node name="Snow_Clump_Spawner" parent="." unique_id=698812283 instance=ExtResource("6_ryrav")]
+position = Vector2(150, 0)
