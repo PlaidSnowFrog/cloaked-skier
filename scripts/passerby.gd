@@ -17,5 +17,9 @@ func _physics_process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	# Only the player is a CharacterBody2D; ignore walls and other bodies
-	if body is CharacterBody2D:
-		ScoreManager.remove_score(3)
+	if not body is CharacterBody2D:
+		return
+	if body.is_parrying():
+		return
+	
+	ScoreManager.remove_score(3)

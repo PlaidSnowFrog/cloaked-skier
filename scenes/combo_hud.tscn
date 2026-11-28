@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://qrtrgb3k5tjc"]
+
+[ext_resource type="Script" uid="uid://c87j2p032rp0a" path="res://scripts/combo_hud.gd" id="1_fwp0f"]
+[ext_resource type="FontFile" uid="uid://dbt4pdhlmgrk6" path="res://assets/quaver.ttf" id="1_lfsub"]
+
+[node name="Combo_HUD" type="Control" unique_id=1732664340]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fwp0f")
+
+[node name="Next_Key" type="Label" parent="." unique_id=1031923490]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("1_lfsub")
+theme_override_font_sizes/font_size = 10
+text = "L"
+
+[node name="Combo" type="Label" parent="." unique_id=771109537]
+layout_mode = 0
+offset_top = 30.0
+offset_right = 40.0
+offset_bottom = 53.0
+theme_override_fonts/font = ExtResource("1_lfsub")
+theme_override_font_sizes/font_size = 10
+text = "0"

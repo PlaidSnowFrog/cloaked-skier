@@ -1,12 +1,13 @@
 [gd_scene format=3 uid="uid://j45bisy6p4mb"]
 
-[ext_resource type="PackedScene" uid="uid://bvm6v7ikse3hp" path="res://scenes/coin_spawner.tscn" id="2_iywne"]
+[ext_resource type="PackedScene" uid="uid://qrtrgb3k5tjc" path="res://scenes/combo_hud.tscn" id="2_gee14"]
 [ext_resource type="PackedScene" path="res://scenes/spawner.tscn" id="3_p57ef"]
 [ext_resource type="PackedScene" uid="uid://ce75lyw8le4ku" path="res://scenes/player.tscn" id="4_u5sy4"]
 [ext_resource type="Texture2D" uid="uid://c0pdkvo7x64ms" path="res://assets/strip.png" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://b1dg52nwryg4k" path="res://scenes/hud.tscn" id="5_ryrav"]
 [ext_resource type="PackedScene" uid="uid://clmwx0uak46m2" path="res://scenes/passerby.tscn" id="7_pby"]
 [ext_resource type="PackedScene" uid="uid://dro0tyi2fsagx" path="res://scenes/snow_clump.tscn" id="8_clump"]
+[ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://scenes/coin.tscn" id="8_gee14"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_uwm63"]
 normal = Vector2(0, 1)
@@ -29,7 +30,13 @@ shape = SubResource("WorldBoundaryShape2D_uwm63")
 shape = SubResource("WorldBoundaryShape2D_wj8pj")
 
 [node name="Player" parent="." unique_id=785412843 instance=ExtResource("4_u5sy4")]
-position = Vector2(-120, -40)
+position = Vector2(-90, -35)
+
+[node name="Combo_HUD" parent="Player" unique_id=1732664340 instance=ExtResource("2_gee14")]
+offset_left = -2.0
+offset_top = -18.0
+offset_right = -2.0
+offset_bottom = -18.0
 
 [node name="HUD" parent="." unique_id=1943327424 instance=ExtResource("5_ryrav")]
 z_index = 5
@@ -65,12 +72,13 @@ texture = ExtResource("5_7jktm")
 position = Vector2(150, 0)
 scene = ExtResource("8_clump")
 
-[node name="PasserbySpawner" parent="Spawners" unique_id=2021187138 instance=ExtResource("3_p57ef")]
+[node name="Passerby_Spawner" parent="Spawners" unique_id=2021187138 instance=ExtResource("3_p57ef")]
 position = Vector2(-158, 0)
 scene = ExtResource("7_pby")
-side = 0
-vertical_padding = 0.0
 interval = 3.0
 
-[node name="Coin_Spawner" parent="Spawners" unique_id=331424730 instance=ExtResource("2_iywne")]
+[node name="Coin_Spawner" parent="Spawners" unique_id=1527912608 instance=ExtResource("3_p57ef")]
 position = Vector2(164, 0)
+scene = ExtResource("8_gee14")
+min_y = -31.0
+max_y = 31.0
