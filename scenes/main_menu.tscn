@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://d4l8ra3mxs0qi"]
+
+[ext_resource type="Script" uid="uid://6miypqb2crws" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://dbt4pdhlmgrk6" path="res://assets/quaver.ttf" id="1_l6cm7"]
+
+[node name="Main_Menu" type="Control" unique_id=898236246]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+
+[node name="Play_Button" type="Button" parent="." unique_id=1039009739]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 220.0
+offset_right = 471.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 54
+text = "Play"
+
+[node name="Quit_Button" type="Button" parent="." unique_id=1856337197]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 431.0
+offset_right = 471.0
+offset_bottom = 597.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 54
+text = "Quit
+"
+
+[node name="Title" type="Label" parent="." unique_id=1885886655]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -299.5
+offset_top = 69.0
+offset_right = 299.5
+offset_bottom = 153.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 84
+text = "Cloaked Skier"
+
+[connection signal="pressed" from="Play_Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="Quit_Button" to="." method="_on_quit_button_pressed"]
