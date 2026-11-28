@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://clmwx0uak46m2" path="res://scenes/passerby.tscn" id="7_pby"]
 [ext_resource type="PackedScene" uid="uid://dro0tyi2fsagx" path="res://scenes/snow_clump.tscn" id="8_clump"]
 [ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://scenes/coin.tscn" id="8_gee14"]
+[ext_resource type="Script" uid="uid://brk861f3d3k1c" path="res://scripts/pause_handler.gd" id="9_0tnpc"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_uwm63"]
 normal = Vector2(0, 1)
@@ -82,3 +83,6 @@ position = Vector2(164, 0)
 scene = ExtResource("8_gee14")
 min_y = -31.0
 max_y = 31.0
+
+[node name="Pause_Handler" type="Node2D" parent="." unique_id=2087581765]
+script = ExtResource("9_0tnpc")
