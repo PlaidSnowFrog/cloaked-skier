@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dro0tyi2fsagx" path="res://scenes/snow_clump.tscn" id="8_clump"]
 [ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://scenes/coin.tscn" id="8_gee14"]
 [ext_resource type="Script" uid="uid://brk861f3d3k1c" path="res://scripts/pause_handler.gd" id="9_0tnpc"]
+[ext_resource type="AudioStream" uid="uid://ca0u8py14mfmt" path="res://assets/Game_Song.wav" id="10_vtaks"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_uwm63"]
 normal = Vector2(0, 1)
@@ -65,9 +66,9 @@ process_material = SubResource("ParticleProcessMaterial_0tnpc")
 
 [node name="HUD" parent="." unique_id=1943327424 instance=ExtResource("5_ryrav")]
 z_index = 5
-offset_left = 72.0
+offset_left = 55.0
 offset_top = -74.0
-offset_right = 72.0
+offset_right = 55.0
 offset_bottom = -74.0
 
 [node name="Parallax" type="Node" parent="." unique_id=100610732]
@@ -110,3 +111,7 @@ max_y = 31.0
 
 [node name="Pause_Handler" type="Node2D" parent="." unique_id=2087581765]
 script = ExtResource("9_0tnpc")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1304932830]
+stream = ExtResource("10_vtaks")
+autoplay = true
