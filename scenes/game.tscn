@@ -17,6 +17,18 @@ distance = -67.0
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wj8pj"]
 distance = -69.0
 
+[sub_resource type="CurveTexture" id="CurveTexture_vtaks"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0tnpc"]
+particle_flag_disable_z = true
+direction = Vector3(-1, 0, 0)
+spread = 7.0
+initial_velocity_max = 129.03
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -2.2351742e-06
+linear_accel_max = -2.2351742e-06
+alpha_curve = SubResource("CurveTexture_vtaks")
+
 [node name="Game" type="Node2D" unique_id=312860542]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1871431077]
@@ -38,6 +50,18 @@ offset_left = -2.0
 offset_top = -18.0
 offset_right = -2.0
 offset_bottom = -18.0
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Player" unique_id=1586211276]
+position = Vector2(7, 7)
+amount = 32
+lifetime = 0.4
+process_material = SubResource("ParticleProcessMaterial_0tnpc")
+
+[node name="GPUParticles2D2" type="GPUParticles2D" parent="Player" unique_id=422859064]
+position = Vector2(7, 7)
+amount = 3
+lifetime = 0.4
+process_material = SubResource("ParticleProcessMaterial_0tnpc")
 
 [node name="HUD" parent="." unique_id=1943327424 instance=ExtResource("5_ryrav")]
 z_index = 5
