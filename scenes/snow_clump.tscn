@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://dro0tyi2fsagx"]
 
 [ext_resource type="Texture2D" uid="uid://l87guaboljj6" path="res://assets/snow_clump.png" id="1_noene"]
-[ext_resource type="Script" uid="uid://ca1q524w3h0op" path="res://scripts/snow_clump.gd" id="2_ys2e5"]
+[ext_resource type="Script" uid="uid://cca0sl6qe6ej" path="res://scripts/classes/mover.gd" id="2_gygml"]
 
 [node name="Sprite2D" type="Sprite2D" unique_id=89967146]
 position = Vector2(4.7683716e-07, 0)
 scale = Vector2(1.875, 1)
 texture = ExtResource("1_noene")
-script = ExtResource("2_ys2e5")
+script = ExtResource("2_gygml")
+offscreen_margin = 30.0

@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bvm6v7ikse3hp"]
 
-[ext_resource type="Script" uid="uid://bcf3we5p7uwaa" path="res://scripts/coin_spawner.gd" id="1_7h776"]
-[ext_resource type="PackedScene" uid="uid://cvjd6peiue8gf" path="res://scenes/coin.tscn" id="2_7dcau"]
+[ext_resource type="Script" uid="uid://dhpkilt6dtm8m" path="res://scripts/classes/spawner.gd" id="1_yjdd8"]
 
 [node name="Coin_Spawner" type="Node2D" unique_id=331424730]
-script = ExtResource("1_7h776")
-coin_scene = ExtResource("2_7dcau")
+script = ExtResource("1_yjdd8")
+min_y = -31.0
+max_y = 31.0
 
 [node name="Timer" type="Timer" parent="." unique_id=338563925]
 autostart = true
