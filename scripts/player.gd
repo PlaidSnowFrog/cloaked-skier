@@ -8,6 +8,9 @@ const PARRY_COOLDOWN := 0.8
 var parry_time := 0.0
 var cooldown := 0.0
 
+func _ready() -> void:
+	add_to_group("player")
+
 func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	var direction := Input.get_axis("game_up", "game_down")

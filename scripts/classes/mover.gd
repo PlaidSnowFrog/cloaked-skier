@@ -11,7 +11,10 @@ func _physics_process(delta: float) -> void:
 	# Left edge of the visible area in world coordinates (accounts for camera zoom/position)
 	var screen_left := (get_viewport().get_canvas_transform().affine_inverse() * Vector2.ZERO).x
 	if global_position.x < screen_left - offscreen_margin:
-		ScoreManager.remove_score(loss_score)
+		# Parrying at the moment something slips past saves the point
+		var player := get_tree().get_first_node_in_group("player")
+		if not (player and player.is_parrying()):
+			ScoreManager.remove_score(loss_score)
 		queue_free()
 
 
