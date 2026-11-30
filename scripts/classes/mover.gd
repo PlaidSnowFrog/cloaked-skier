@@ -19,8 +19,11 @@ func _physics_process(delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if not body is CharacterBody2D:
 		return
-	if body.is_parrying() and interaction_score < 0:
+	if interaction_score < 0:
+		# Hazards (passersby) keep going after a hit; a parry blocks the coin loss
+		if not body.is_parrying():
+			ScoreManager.add_score(interaction_score)
 		return
-	
-	ScoreManager.add_score(interaction_score)
+
+	ScoreManager.add_score(interaction_score * ComboManager.multiplier())
 	queue_free()

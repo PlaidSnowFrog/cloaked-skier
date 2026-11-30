@@ -8,7 +8,7 @@ var score: int = 0
 var high: int = 0
 
 func add_score(amount: int) -> void:
-	score += amount
+	score = max(score + amount, 0)
 	if score > high:
 		high = score
 		new_high_score.emit(high)

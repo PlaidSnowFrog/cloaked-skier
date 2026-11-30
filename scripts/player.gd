@@ -5,8 +5,8 @@ const SPEED = 200.0
 const PARRY_WINDOW := 0.4
 const PARRY_COOLDOWN := 0.8
 
-var parry_time := 0
-var cooldown := 0
+var parry_time := 0.0
+var cooldown := 0.0
 
 func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
@@ -14,7 +14,7 @@ func _physics_process(delta: float) -> void:
 	if direction:
 		velocity.y = direction * SPEED
 	else:
-		velocity.y = move_toward(velocity.x, 0, SPEED)
+		velocity.y = move_toward(velocity.y, 0, SPEED)
 
 	move_and_slide()
 
